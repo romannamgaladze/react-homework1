@@ -1,0 +1,23 @@
+.footer {
+  position: fixed;
+  background-color: blueviolet;
+  color: white;
+  height: 5vh;
+  width: 100%;
+  bottom: 100px;
+}
+.footercontent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: bisque;
+  color: black;
+  font-size: 30px;
+  gap: 30px;
+}
+.footercomponents {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+}
